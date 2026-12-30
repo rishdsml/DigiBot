@@ -3,11 +3,12 @@ from datetime import datetime, timedelta, timezone
 import os
 import psycopg2
 from fastapi import HTTPException
+from pool import get_conn
 
 
 def get_connected_account():
 
-    conn = psycopg2.connect(os.getenv("DATABASE_URL"))
+    conn = get_conn()
 
     try:
         with conn.cursor() as cur:
@@ -37,7 +38,7 @@ def get_connected_account():
 
 def get_account_summary(client_id: str):
 
-    conn = psycopg2.connect(os.getenv("DATABASE_URL"))
+    conn = get_conn()
 
     try:
         with conn.cursor() as cur:

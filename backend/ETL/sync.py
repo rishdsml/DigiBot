@@ -1,24 +1,25 @@
+from ETL.Truncate import truncate_tables, TABLES
+from ETL.mock_ETL_backfill import run_mock, YESTERDAY
+from pool import get_conn
 
-from ETL.Truncate import truncate_tables
-from ETL.mock_ETL_backfill import run_mock
-
+def data_is_current():
+    conn = get_conn()
+    try:
+        with conn.cursor() as cur:
+            for table in TABLES:
+                cur.execute(f"SELECT MAX(date) FROM {table}")
+                if str(cur.fetchone()[0])[:10] != YESTERDAY.isoformat():
+                    return False
+        return True
+    finally:
+        conn.close()
 
 def sync():
-    print("\n========== STARTING SYNC ==========\n")
-
-    try:
-        print("[1/2] Truncating existing tables...")
-        truncate_tables()
-
-        print("\n[2/2] Running mock ETL backfill...")
-        run_mock(mode="backfill")
-
-        print("\n========== SYNC COMPLETED ==========\n")
-
-    except Exception as e:
-        print(f"\nSYNC FAILED: {e}")
-        raise
-
+    if data_is_current():
+        print("Data already up to date, skipping sync")
+        return
+    truncate_tables()
+    run_mock(mode="backfill")
 
 if __name__ == "__main__":
     sync()

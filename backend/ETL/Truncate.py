@@ -1,6 +1,7 @@
 import os
 import psycopg2
 from dotenv import load_dotenv
+from pool import get_conn
 
 load_dotenv()
 
@@ -14,7 +15,7 @@ TABLES = [
 ]
 
 def truncate_tables():
-    conn = psycopg2.connect(os.getenv("DATABASE_URL"))
+    conn = get_conn()
 
     try:
         with conn.cursor() as cur:

@@ -11,6 +11,7 @@ from pathlib import Path
 from datetime import date
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from pool import get_conn
 
 load_dotenv()
 
@@ -1432,34 +1433,17 @@ def load_conversions(rows: list[dict]):
         print("No conversion rows to load.")
         return
 
-    conn = psycopg2.connect(os.getenv("DATABASE_URL"))
-    cur = conn.cursor()
-
     query = """
         INSERT INTO conversions (
-            client_id,
-            conversion_action_id,
-            conversion_action_name,
-            conversion_category,
-            action_optimization,
-            status,
-            conversions,
-            conversion_value,
-            all_conversions,
-            all_conversions_value,
-            date
+            client_id, conversion_action_id, conversion_action_name,
+            conversion_category, action_optimization, status,
+            conversions, conversion_value,
+            all_conversions, all_conversions_value, date
         ) VALUES (
-            %(client_id)s,
-            %(conversion_action_id)s,
-            %(conversion_action_name)s,
-            %(conversion_category)s,
-            %(action_optimization)s,
-            %(status)s,
-            %(conversions)s,
-            %(conversion_value)s,
-            %(all_conversions)s,
-            %(all_conversions_value)s,
-            %(date)s
+            %(client_id)s, %(conversion_action_id)s, %(conversion_action_name)s,
+            %(conversion_category)s, %(action_optimization)s, %(status)s,
+            %(conversions)s, %(conversion_value)s,
+            %(all_conversions)s, %(all_conversions_value)s, %(date)s
         )
         ON CONFLICT (client_id, conversion_action_id, date)
         DO UPDATE SET
@@ -1471,19 +1455,21 @@ def load_conversions(rows: list[dict]):
             status = EXCLUDED.status
     """
 
-    execute_batch(cur, query, rows, page_size=500)
-
-    conn.commit()
-    cur.close()
-    conn.close()
-    print(f"Loaded {len(rows)} rows into conversions table.")
+    conn = get_conn()
+    try:
+        with conn.cursor() as cur:
+            execute_batch(cur, query, rows, page_size=500)
+        conn.commit()
+        print(f"Loaded {len(rows)} rows into conversions table.")
+    finally:
+        conn.close()
 
 def load_campaigns(rows: list[dict]):
     if not rows:
         print("No campaign rows to load.")
         return
 
-    conn = psycopg2.connect(os.getenv("DATABASE_URL"))
+    conn = get_conn()
 
     query = """
         INSERT INTO campaigns_daily (
@@ -1598,7 +1584,7 @@ def load_ad_group(data: list[dict]):
         print("No Ad Group records to insert")
         return
 
-    conn = psycopg2.connect(os.getenv("DATABASE_URL"))
+    conn = get_conn()
 
     query = """
         INSERT INTO ad_groups_daily (
@@ -1672,7 +1658,7 @@ def load_keyword(data: list[dict]):
         print("No Keyword records to insert")
         return
 
-    conn = psycopg2.connect(os.getenv("DATABASE_URL"))
+    conn = get_conn()
 
     query = """
         INSERT INTO keywords_daily (
@@ -1747,7 +1733,7 @@ def load_search_terms_daily(data):
     cur = None
 
     try:
-        conn = psycopg2.connect(os.getenv("DATABASE_URL"))
+        conn = get_conn()
         cur = conn.cursor()
 
         query = """
@@ -1856,7 +1842,7 @@ def load_ads_daily(data):
     cur = None
 
     try:
-        conn = psycopg2.connect(os.getenv("DATABASE_URL"))
+        conn = get_conn()
         cur = conn.cursor()
 
         query = """
