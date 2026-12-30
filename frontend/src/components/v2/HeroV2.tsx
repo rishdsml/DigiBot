@@ -16,20 +16,41 @@ gsap.registerPlugin(useGSAP);
  * The centre is the product itself: a film of the real dashboard (public/media/clips/hero-full.mp4).
  */
 
-/** The hero film: muted, looping, plays only while visible; reduced motion shows the poster still. */
+/** The hero film: muted, looping, always autoplays, and pauses only while scrolled out of view. */
 function HeroFilm() {
   const v = useRef<HTMLVideoElement>(null);
   useEffect(() => {
     const el = v.current;
     if (!el) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      el.removeAttribute("autoplay");
-      el.pause();
-      return;
-    }
-    const io = new IntersectionObserver(([e]) => (e.isIntersecting ? el.play().catch(() => {}) : el.pause()), { threshold: 0.15 });
+    // React can leave a server-rendered video unmuted, and browsers block unmuted autoplay
+    el.muted = true;
+    el.defaultMuted = true;
+
+    let visible = true;
+    const play = () => {
+      if (visible) el.play().catch(() => {});
+    };
+    const io = new IntersectionObserver(
+      ([e]) => {
+        visible = e.isIntersecting;
+        if (visible) play();
+        else el.pause();
+      },
+      { threshold: 0.15 },
+    );
     io.observe(el);
-    return () => io.disconnect();
+    el.addEventListener("canplay", play);
+    // if the browser still blocks it (Low Power Mode), start on the first tap or key press
+    window.addEventListener("pointerdown", play);
+    window.addEventListener("keydown", play);
+    play();
+
+    return () => {
+      io.disconnect();
+      el.removeEventListener("canplay", play);
+      window.removeEventListener("pointerdown", play);
+      window.removeEventListener("keydown", play);
+    };
   }, []);
   return (
     <video
@@ -41,7 +62,7 @@ function HeroFilm() {
       muted
       loop
       playsInline
-      preload="metadata"
+      preload="auto"
       aria-label="The DigitalMantra dashboard: account overview, the daily trend, Digibot answering what to fix first, and the recommendation it points to"
     />
   );
