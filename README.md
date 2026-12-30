@@ -5,8 +5,6 @@ This is the first project my sister and I have built together. It is an AI assis
 We are currently in pre-sale, so everything you see here runs on sample data.
 <img width="1279" height="715" alt="image" src="https://github.com/user-attachments/assets/dcc6b94d-89ce-4600-84d1-4d344f8e9ac6" />
 
-
-![Landing page, continued](docs/screenshots/landing-2.png)
 <img width="1272" height="712" alt="image" src="https://github.com/user-attachments/assets/5222d6ff-413d-4e47-b10a-6bb118dd3aed" />
 
 
