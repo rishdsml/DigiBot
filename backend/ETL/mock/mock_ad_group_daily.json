@@ -1,0 +1,215 @@
+{
+  "results": [
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "advertisingChannelType": "SEARCH", "advertisingChannelSubType": null},
+      "adGroup": {
+        "id": "601000001",
+        "name": "Road Accidents",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "cpcBidMicros": null,
+        "targetCpaMicros": null,
+        "targetRoas": null,
+        "effectiveTargetCpaMicros": null,
+        "effectiveTargetCpaSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "effectiveTargetRoas": null,
+        "effectiveTargetRoasSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "optimizedTargetingEnabled": true
+      },
+      "metrics": {"impressions": "519", "clicks": "40", "costMicros": "1870000000", "conversions": "4.0", "conversionsValue": "0.0", "allConversions": "4.0", "allConversionsValue": "0.0", "searchImpressionShare": "0.28", "searchRankLostImpressionShare": "0.06", "topImpressionPercentage": "0.70", "absoluteTopImpressionPercentage": "0.32"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "advertisingChannelType": "SEARCH", "advertisingChannelSubType": null},
+      "adGroup": {
+        "id": "601000002",
+        "name": "Workplace Injuries",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "cpcBidMicros": null,
+        "targetCpaMicros": null,
+        "targetRoas": null,
+        "effectiveTargetCpaMicros": null,
+        "effectiveTargetCpaSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "effectiveTargetRoas": null,
+        "effectiveTargetRoasSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "optimizedTargetingEnabled": true
+      },
+      "metrics": {"impressions": "299", "clicks": "22", "costMicros": "1050000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0", "searchImpressionShare": "0.31", "searchRankLostImpressionShare": "0.09", "topImpressionPercentage": "0.62", "absoluteTopImpressionPercentage": "0.27"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "advertisingChannelType": "SEARCH", "advertisingChannelSubType": null},
+      "adGroup": {
+        "id": "601000003",
+        "name": "Divorce Proceedings",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "cpcBidMicros": null,
+        "targetCpaMicros": null,
+        "targetRoas": null,
+        "effectiveTargetCpaMicros": "500000000",
+        "effectiveTargetCpaSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "effectiveTargetRoas": null,
+        "effectiveTargetRoasSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "optimizedTargetingEnabled": false
+      },
+      "metrics": {"impressions": "303", "clicks": "21", "costMicros": "820000000", "conversions": "2.0", "conversionsValue": "0.0", "allConversions": "2.0", "allConversionsValue": "0.0", "searchImpressionShare": "0.61", "searchRankLostImpressionShare": "0.19", "topImpressionPercentage": "0.54", "absoluteTopImpressionPercentage": "0.22"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "advertisingChannelType": "SEARCH", "advertisingChannelSubType": null},
+      "adGroup": {
+        "id": "601000004",
+        "name": "Child Custody",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "cpcBidMicros": null,
+        "targetCpaMicros": "600000000",
+        "targetRoas": null,
+        "effectiveTargetCpaMicros": "600000000",
+        "effectiveTargetCpaSource": "AD_GROUP",
+        "effectiveTargetRoas": null,
+        "effectiveTargetRoasSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "optimizedTargetingEnabled": false
+      },
+      "metrics": {"impressions": "196", "clicks": "13", "costMicros": "530000000", "conversions": "1.0", "conversionsValue": "0.0", "allConversions": "1.0", "allConversionsValue": "0.0", "searchImpressionShare": "0.57", "searchRankLostImpressionShare": "0.25", "topImpressionPercentage": "0.49", "absoluteTopImpressionPercentage": "0.19"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000003", "name": "Property Disputes 2026", "advertisingChannelType": "SEARCH", "advertisingChannelSubType": null},
+      "adGroup": {
+        "id": "601000005",
+        "name": "Land Disputes",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "cpcBidMicros": "65000000",
+        "targetCpaMicros": null,
+        "targetRoas": null,
+        "effectiveTargetCpaMicros": null,
+        "effectiveTargetCpaSource": "AD_GROUP_BIDDING_STRATEGY",
+        "effectiveTargetRoas": null,
+        "effectiveTargetRoasSource": "AD_GROUP_BIDDING_STRATEGY",
+        "optimizedTargetingEnabled": false
+      },
+      "metrics": {"impressions": "193", "clicks": "11", "costMicros": "770000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0", "searchImpressionShare": "0.43", "searchRankLostImpressionShare": "0.53", "topImpressionPercentage": "0.37", "absoluteTopImpressionPercentage": "0.14"}
+    },
+
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "advertisingChannelType": "SEARCH", "advertisingChannelSubType": null},
+      "adGroup": {
+        "id": "601000001",
+        "name": "Road Accidents",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "cpcBidMicros": null,
+        "targetCpaMicros": null,
+        "targetRoas": null,
+        "effectiveTargetCpaMicros": null,
+        "effectiveTargetCpaSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "effectiveTargetRoas": null,
+        "effectiveTargetRoasSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "optimizedTargetingEnabled": true
+      },
+      "metrics": {"impressions": "524", "clicks": "41", "costMicros": "1880000000", "conversions": "4.0", "conversionsValue": "0.0", "allConversions": "4.0", "allConversionsValue": "0.0", "searchImpressionShare": "0.27", "searchRankLostImpressionShare": "0.06", "topImpressionPercentage": "0.71", "absoluteTopImpressionPercentage": "0.33"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "advertisingChannelType": "SEARCH", "advertisingChannelSubType": null},
+      "adGroup": {
+        "id": "601000002",
+        "name": "Workplace Injuries",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "cpcBidMicros": null,
+        "targetCpaMicros": null,
+        "targetRoas": null,
+        "effectiveTargetCpaMicros": null,
+        "effectiveTargetCpaSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "effectiveTargetRoas": null,
+        "effectiveTargetRoasSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "optimizedTargetingEnabled": true
+      },
+      "metrics": {"impressions": "302", "clicks": "22", "costMicros": "1060000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0", "searchImpressionShare": "0.30", "searchRankLostImpressionShare": "0.09", "topImpressionPercentage": "0.62", "absoluteTopImpressionPercentage": "0.27"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "advertisingChannelType": "SEARCH", "advertisingChannelSubType": null},
+      "adGroup": {
+        "id": "601000003",
+        "name": "Divorce Proceedings",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "cpcBidMicros": null,
+        "targetCpaMicros": null,
+        "targetRoas": null,
+        "effectiveTargetCpaMicros": "500000000",
+        "effectiveTargetCpaSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "effectiveTargetRoas": null,
+        "effectiveTargetRoasSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "optimizedTargetingEnabled": false
+      },
+      "metrics": {"impressions": "306", "clicks": "21", "costMicros": "825000000", "conversions": "2.0", "conversionsValue": "0.0", "allConversions": "2.0", "allConversionsValue": "0.0", "searchImpressionShare": "0.62", "searchRankLostImpressionShare": "0.19", "topImpressionPercentage": "0.55", "absoluteTopImpressionPercentage": "0.23"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "advertisingChannelType": "SEARCH", "advertisingChannelSubType": null},
+      "adGroup": {
+        "id": "601000004",
+        "name": "Child Custody",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "cpcBidMicros": null,
+        "targetCpaMicros": "600000000",
+        "targetRoas": null,
+        "effectiveTargetCpaMicros": "600000000",
+        "effectiveTargetCpaSource": "AD_GROUP",
+        "effectiveTargetRoas": null,
+        "effectiveTargetRoasSource": "CAMPAIGN_BIDDING_STRATEGY",
+        "optimizedTargetingEnabled": false
+      },
+      "metrics": {"impressions": "197", "clicks": "14", "costMicros": "535000000", "conversions": "1.0", "conversionsValue": "0.0", "allConversions": "1.0", "allConversionsValue": "0.0", "searchImpressionShare": "0.57", "searchRankLostImpressionShare": "0.25", "topImpressionPercentage": "0.49", "absoluteTopImpressionPercentage": "0.19"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000003", "name": "Property Disputes 2026", "advertisingChannelType": "SEARCH", "advertisingChannelSubType": null},
+      "adGroup": {
+        "id": "601000005",
+        "name": "Land Disputes",
+        "type": "SEARCH_STANDARD",
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "cpcBidMicros": "65000000",
+        "targetCpaMicros": null,
+        "targetRoas": null,
+        "effectiveTargetCpaMicros": null,
+        "effectiveTargetCpaSource": "AD_GROUP_BIDDING_STRATEGY",
+        "effectiveTargetRoas": null,
+        "effectiveTargetRoasSource": "AD_GROUP_BIDDING_STRATEGY",
+        "optimizedTargetingEnabled": false
+      },
+      "metrics": {"impressions": "191", "clicks": "10", "costMicros": "760000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0", "searchImpressionShare": "0.42", "searchRankLostImpressionShare": "0.53", "topImpressionPercentage": "0.36", "absoluteTopImpressionPercentage": "0.13"}
+    }
+  ]
+}

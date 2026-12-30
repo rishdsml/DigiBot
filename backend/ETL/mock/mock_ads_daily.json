@@ -1,0 +1,305 @@
+{
+  "results": [
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026"},
+      "adGroup": {"id": "601000001", "name": "Road Accidents"},
+      "adGroupAd": {
+        "status": "ENABLED",
+        "adStrength": "EXCELLENT",
+        "ad": {
+          "id": "401000001",
+          "name": "Road Accident Lawyer Ad",
+          "type": "RESPONSIVE_SEARCH_AD",
+          "finalUrls": ["https://www.meridianlegal.in/road-accident"],
+          "displayUrl": "meridianlegal.in/Road-Accident",
+          "responsiveSearchAd": {
+            "headlines": [
+              {"text": "Injured in a Road Accident?", "pinnedField": "HEADLINE_1"},
+              {"text": "Expert Accident Lawyers Pune", "pinnedField": null},
+              {"text": "Free Case Evaluation Today", "pinnedField": null}
+            ],
+            "descriptions": [
+              {"text": "Experienced road accident lawyers fighting for your compensation. No win, no fee.", "pinnedField": null},
+              {"text": "Get expert legal advice today. Call us for a free consultation.", "pinnedField": null}
+            ],
+            "path1": "Accident",
+            "path2": "Lawyer"
+          }
+        }
+      },
+      "metrics": {"impressions": 519, "clicks": 40, "costMicros": 1870000000, "conversions": 4.0, "conversionsValue": 0.0, "allConversions": 4.0, "allConversionsValue": 0.0}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026"},
+      "adGroup": {"id": "601000002", "name": "Workplace Injuries"},
+      "adGroupAd": {
+        "status": "ENABLED",
+        "adStrength": "GOOD",
+        "ad": {
+          "id": "401000002",
+          "name": "Workplace Injury Ad",
+          "type": "RESPONSIVE_SEARCH_AD",
+          "finalUrls": ["https://www.meridianlegal.in/workplace-injury"],
+          "displayUrl": "meridianlegal.in/Workplace-Injury",
+          "responsiveSearchAd": {
+            "headlines": [
+              {"text": "Hurt at Work? We Can Help", "pinnedField": "HEADLINE_1"},
+              {"text": "Workplace Injury Specialists", "pinnedField": null},
+              {"text": "No Win No Fee Lawyers", "pinnedField": null}
+            ],
+            "descriptions": [
+              {"text": "Suffered a workplace injury? Our specialists will fight for your rights.", "pinnedField": null},
+              {"text": "Expert workplace injury lawyers. Get the compensation you deserve.", "pinnedField": null}
+            ],
+            "path1": "Workplace",
+            "path2": "Injury"
+          }
+        }
+      },
+      "metrics": {"impressions": 299, "clicks": 22, "costMicros": 1050000000, "conversions": 0.0, "conversionsValue": 0.0, "allConversions": 0.0, "allConversionsValue": 0.0}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026"},
+      "adGroup": {"id": "601000003", "name": "Divorce Proceedings"},
+      "adGroupAd": {
+        "status": "ENABLED",
+        "adStrength": "EXCELLENT",
+        "ad": {
+          "id": "401000003",
+          "name": "Divorce Lawyer Ad",
+          "type": "RESPONSIVE_SEARCH_AD",
+          "finalUrls": ["https://www.meridianlegal.in/divorce"],
+          "displayUrl": "meridianlegal.in/Divorce-Lawyer",
+          "responsiveSearchAd": {
+            "headlines": [
+              {"text": "Trusted Divorce Lawyers Pune", "pinnedField": "HEADLINE_1"},
+              {"text": "Compassionate Legal Support", "pinnedField": null},
+              {"text": "Speak to a Lawyer Today", "pinnedField": null}
+            ],
+            "descriptions": [
+              {"text": "Experienced divorce lawyers providing compassionate legal support in Pune.", "pinnedField": null},
+              {"text": "Protect your interests with expert family law advice. Free consultation.", "pinnedField": null}
+            ],
+            "path1": "Divorce",
+            "path2": "Lawyer"
+          }
+        }
+      },
+      "metrics": {"impressions": 303, "clicks": 21, "costMicros": 820000000, "conversions": 2.0, "conversionsValue": 0.0, "allConversions": 2.0, "allConversionsValue": 0.0}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026"},
+      "adGroup": {"id": "601000004", "name": "Child Custody"},
+      "adGroupAd": {
+        "status": "ENABLED",
+        "adStrength": "GOOD",
+        "ad": {
+          "id": "401000004",
+          "name": "Child Custody Ad",
+          "type": "RESPONSIVE_SEARCH_AD",
+          "finalUrls": ["https://www.meridianlegal.in/child-custody"],
+          "displayUrl": "meridianlegal.in/Child-Custody",
+          "responsiveSearchAd": {
+            "headlines": [
+              {"text": "Child Custody Lawyers Pune", "pinnedField": "HEADLINE_1"},
+              {"text": "Protect Your Parental Rights", "pinnedField": null},
+              {"text": "Expert Family Law Advice", "pinnedField": null}
+            ],
+            "descriptions": [
+              {"text": "Experienced child custody lawyers protecting your parental rights in Pune.", "pinnedField": null},
+              {"text": "Get expert legal advice on child custody matters. Call for a free consultation.", "pinnedField": null}
+            ],
+            "path1": "Child",
+            "path2": "Custody"
+          }
+        }
+      },
+      "metrics": {"impressions": 196, "clicks": 13, "costMicros": 530000000, "conversions": 1.0, "conversionsValue": 0.0, "allConversions": 1.0, "allConversionsValue": 0.0}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000003", "name": "Property Disputes 2026"},
+      "adGroup": {"id": "601000005", "name": "Land Disputes"},
+      "adGroupAd": {
+        "status": "ENABLED",
+        "adStrength": "AVERAGE",
+        "ad": {
+          "id": "401000005",
+          "name": "Property Dispute Ad",
+          "type": "RESPONSIVE_SEARCH_AD",
+          "finalUrls": ["https://www.meridianlegal.in/property-disputes"],
+          "displayUrl": "meridianlegal.in/Property-Dispute",
+          "responsiveSearchAd": {
+            "headlines": [
+              {"text": "Property Dispute Lawyers", "pinnedField": "HEADLINE_1"},
+              {"text": "Resolve Land Disputes Fast", "pinnedField": null},
+              {"text": "Legal Help for Land Issues", "pinnedField": null}
+            ],
+            "descriptions": [
+              {"text": "Expert property dispute lawyers helping resolve land and inheritance issues.", "pinnedField": null},
+              {"text": "Get legal help for property disputes in Pune. Experienced lawyers ready to help.", "pinnedField": null}
+            ],
+            "path1": "Property",
+            "path2": "Dispute"
+          }
+        }
+      },
+      "metrics": {"impressions": 193, "clicks": 11, "costMicros": 770000000, "conversions": 0.0, "conversionsValue": 0.0, "allConversions": 0.0, "allConversionsValue": 0.0}
+    },
+
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026"},
+      "adGroup": {"id": "601000001", "name": "Road Accidents"},
+      "adGroupAd": {
+        "status": "ENABLED",
+        "adStrength": "EXCELLENT",
+        "ad": {
+          "id": "401000001",
+          "name": "Road Accident Lawyer Ad",
+          "type": "RESPONSIVE_SEARCH_AD",
+          "finalUrls": ["https://www.meridianlegal.in/road-accident"],
+          "displayUrl": "meridianlegal.in/Road-Accident",
+          "responsiveSearchAd": {
+            "headlines": [
+              {"text": "Injured in a Road Accident?", "pinnedField": "HEADLINE_1"},
+              {"text": "Expert Accident Lawyers Pune", "pinnedField": null},
+              {"text": "Free Case Evaluation Today", "pinnedField": null}
+            ],
+            "descriptions": [
+              {"text": "Experienced road accident lawyers fighting for your compensation. No win, no fee.", "pinnedField": null},
+              {"text": "Get expert legal advice today. Call us for a free consultation.", "pinnedField": null}
+            ],
+            "path1": "Accident",
+            "path2": "Lawyer"
+          }
+        }
+      },
+      "metrics": {"impressions": 524, "clicks": 41, "costMicros": 1880000000, "conversions": 4.0, "conversionsValue": 0.0, "allConversions": 4.0, "allConversionsValue": 0.0}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026"},
+      "adGroup": {"id": "601000002", "name": "Workplace Injuries"},
+      "adGroupAd": {
+        "status": "ENABLED",
+        "adStrength": "GOOD",
+        "ad": {
+          "id": "401000002",
+          "name": "Workplace Injury Ad",
+          "type": "RESPONSIVE_SEARCH_AD",
+          "finalUrls": ["https://www.meridianlegal.in/workplace-injury"],
+          "displayUrl": "meridianlegal.in/Workplace-Injury",
+          "responsiveSearchAd": {
+            "headlines": [
+              {"text": "Hurt at Work? We Can Help", "pinnedField": "HEADLINE_1"},
+              {"text": "Workplace Injury Specialists", "pinnedField": null},
+              {"text": "No Win No Fee Lawyers", "pinnedField": null}
+            ],
+            "descriptions": [
+              {"text": "Suffered a workplace injury? Our specialists will fight for your rights.", "pinnedField": null},
+              {"text": "Expert workplace injury lawyers. Get the compensation you deserve.", "pinnedField": null}
+            ],
+            "path1": "Workplace",
+            "path2": "Injury"
+          }
+        }
+      },
+      "metrics": {"impressions": 302, "clicks": 22, "costMicros": 1060000000, "conversions": 0.0, "conversionsValue": 0.0, "allConversions": 0.0, "allConversionsValue": 0.0}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026"},
+      "adGroup": {"id": "601000003", "name": "Divorce Proceedings"},
+      "adGroupAd": {
+        "status": "ENABLED",
+        "adStrength": "EXCELLENT",
+        "ad": {
+          "id": "401000003",
+          "name": "Divorce Lawyer Ad",
+          "type": "RESPONSIVE_SEARCH_AD",
+          "finalUrls": ["https://www.meridianlegal.in/divorce"],
+          "displayUrl": "meridianlegal.in/Divorce-Lawyer",
+          "responsiveSearchAd": {
+            "headlines": [
+              {"text": "Trusted Divorce Lawyers Pune", "pinnedField": "HEADLINE_1"},
+              {"text": "Compassionate Legal Support", "pinnedField": null},
+              {"text": "Speak to a Lawyer Today", "pinnedField": null}
+            ],
+            "descriptions": [
+              {"text": "Experienced divorce lawyers providing compassionate legal support in Pune.", "pinnedField": null},
+              {"text": "Protect your interests with expert family law advice. Free consultation.", "pinnedField": null}
+            ],
+            "path1": "Divorce",
+            "path2": "Lawyer"
+          }
+        }
+      },
+      "metrics": {"impressions": 306, "clicks": 21, "costMicros": 825000000, "conversions": 2.0, "conversionsValue": 0.0, "allConversions": 2.0, "allConversionsValue": 0.0}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026"},
+      "adGroup": {"id": "601000004", "name": "Child Custody"},
+      "adGroupAd": {
+        "status": "ENABLED",
+        "adStrength": "GOOD",
+        "ad": {
+          "id": "401000004",
+          "name": "Child Custody Ad",
+          "type": "RESPONSIVE_SEARCH_AD",
+          "finalUrls": ["https://www.meridianlegal.in/child-custody"],
+          "displayUrl": "meridianlegal.in/Child-Custody",
+          "responsiveSearchAd": {
+            "headlines": [
+              {"text": "Child Custody Lawyers Pune", "pinnedField": "HEADLINE_1"},
+              {"text": "Protect Your Parental Rights", "pinnedField": null},
+              {"text": "Expert Family Law Advice", "pinnedField": null}
+            ],
+            "descriptions": [
+              {"text": "Experienced child custody lawyers protecting your parental rights in Pune.", "pinnedField": null},
+              {"text": "Get expert legal advice on child custody matters. Call for a free consultation.", "pinnedField": null}
+            ],
+            "path1": "Child",
+            "path2": "Custody"
+          }
+        }
+      },
+      "metrics": {"impressions": 197, "clicks": 14, "costMicros": 535000000, "conversions": 1.0, "conversionsValue": 0.0, "allConversions": 1.0, "allConversionsValue": 0.0}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000003", "name": "Property Disputes 2026"},
+      "adGroup": {"id": "601000005", "name": "Land Disputes"},
+      "adGroupAd": {
+        "status": "ENABLED",
+        "adStrength": "AVERAGE",
+        "ad": {
+          "id": "401000005",
+          "name": "Property Dispute Ad",
+          "type": "RESPONSIVE_SEARCH_AD",
+          "finalUrls": ["https://www.meridianlegal.in/property-disputes"],
+          "displayUrl": "meridianlegal.in/Property-Dispute",
+          "responsiveSearchAd": {
+            "headlines": [
+              {"text": "Property Dispute Lawyers", "pinnedField": "HEADLINE_1"},
+              {"text": "Resolve Land Disputes Fast", "pinnedField": null},
+              {"text": "Legal Help for Land Issues", "pinnedField": null}
+            ],
+            "descriptions": [
+              {"text": "Expert property dispute lawyers helping resolve land and inheritance issues.", "pinnedField": null},
+              {"text": "Get legal help for property disputes in Pune. Experienced lawyers ready to help.", "pinnedField": null}
+            ],
+            "path1": "Property",
+            "path2": "Dispute"
+          }
+        }
+      },
+      "metrics": {"impressions": 191, "clicks": 10, "costMicros": 760000000, "conversions": 0.0, "conversionsValue": 0.0, "allConversions": 0.0, "allConversionsValue": 0.0}
+    }
+  ]
+}

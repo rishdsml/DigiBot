@@ -1,0 +1,72 @@
+[
+  {
+    "name": "campaign_performance",
+    "query": "SELECT campaign_id, campaign_name, channel_type, SUM(impressions) AS impressions, SUM(clicks) AS clicks, SUM(cost) AS spend, SUM(conversions) AS conversions, ROUND(SUM(clicks)::numeric / NULLIF(SUM(impressions), 0) * 100, 2) AS ctr, ROUND(SUM(cost) / NULLIF(SUM(clicks), 0), 2) AS cpc, ROUND(SUM(conversions) / NULLIF(SUM(clicks), 0) * 100, 2) AS cvr, ROUND(SUM(cost) / NULLIF(SUM(conversions), 0), 2) AS cpa, ROUND(AVG(search_impression_share) * 100, 2) AS avg_daily_search_impression_share, ROUND(AVG(search_budget_lost_is) * 100, 2) AS avg_daily_search_budget_lost_is, ROUND(AVG(search_rank_lost_is) * 100, 2) AS avg_daily_search_rank_lost_is, ROUND(AVG(search_top_is) * 100, 2) AS avg_daily_search_top_is, ROUND(AVG(search_abs_top_is) * 100, 2) AS avg_daily_search_abs_top_is FROM campaigns_daily WHERE client_id = 'd1e2971e-e7c9-4bfe-8594-e73cf2ddb927' AND date BETWEEN %(start_date)s AND %(end_date)s GROUP BY campaign_id, campaign_name, channel_type ORDER BY spend DESC",
+    "analysis": [
+      "Evaluate every campaign using spend, conversions and CPA to identify the strongest and weakest campaigns.",
+      "Identify campaigns consuming significant spend but generating disproportionately few conversions or carrying unusually high CPA.",
+      "Examine CTR, CPC, CVR and impression share to identify additional performance issues and determine which campaign requires deeper investigation."
+    ],
+    "recommendation": [
+      "Identify opportunities to reduce wasted spend in campaigns with high CPA and weak conversion contribution.",
+      "Highlight campaigns with strong conversion volume and efficient CPA that may warrant further investment evaluation.",
+      "Based on the identified campaign issue, recommend the most relevant next level of investigation: ad groups, keywords, search terms or ads. Explain why that level should be investigated."
+    ]
+  },
+  {
+    "name": "ad_group_performance",
+    "query": "SELECT campaign_id, campaign_name, ad_group_id, ad_group_name, type AS ad_group_type, SUM(impressions) AS impressions, SUM(clicks) AS clicks, SUM(cost) AS spend, SUM(conversions) AS conversions, ROUND(SUM(clicks)::numeric / NULLIF(SUM(impressions), 0) * 100, 2) AS ctr, ROUND(SUM(cost) / NULLIF(SUM(clicks), 0), 2) AS cpc, ROUND(SUM(conversions) / NULLIF(SUM(clicks), 0) * 100, 2) AS cvr, ROUND(SUM(cost) / NULLIF(SUM(conversions), 0), 2) AS cpa, ROUND(AVG(search_impression_share) * 100, 2) AS avg_daily_search_impression_share, ROUND(AVG(search_rank_lost_is) * 100, 2) AS avg_daily_search_rank_lost_is, ROUND(AVG(top_impression_percentage) * 100, 2) AS avg_daily_top_impression_percentage, ROUND(AVG(absolute_top_impression_percentage) * 100, 2) AS avg_daily_absolute_top_impression_percentage FROM ad_groups_daily WHERE client_id = 'd1e2971e-e7c9-4bfe-8594-e73cf2ddb927' AND date BETWEEN %(start_date)s AND %(end_date)s GROUP BY campaign_id, campaign_name, ad_group_id, ad_group_name, type ORDER BY spend DESC",
+    "analysis": [
+      "Evaluate ad groups within their respective campaigns using spend, conversions and CPA to identify the strongest and weakest ad groups.",
+      "Identify ad groups consuming significant spend but generating disproportionately few conversions or carrying unusually high CPA.",
+      "Examine CTR, CPC, CVR and impression share to identify performance issues and determine which ad groups require deeper investigation."
+    ],
+    "recommendation": [
+      "Identify opportunities to reduce wasted spend in ad groups with high CPA and weak conversion contribution.",
+      "Highlight ad groups with strong conversion volume and efficient CPA that may warrant further investment evaluation.",
+      "Based on the identified ad group issue, recommend the most relevant next level of investigation: keywords, search terms or ads. Explain why that level should be investigated."
+    ]
+  },
+  {
+    "name": "keyword_performance",
+    "query": "SELECT campaign_id, campaign_name, ad_group_id, ad_group_name, criterion_id AS keyword_id, keyword_text, match_type, is_negative, SUM(impressions) AS impressions, SUM(clicks) AS clicks, SUM(cost) AS spend, SUM(conversions) AS conversions, ROUND(SUM(clicks)::numeric / NULLIF(SUM(impressions), 0) * 100, 2) AS ctr, ROUND(SUM(cost) / NULLIF(SUM(clicks), 0), 2) AS cpc, ROUND(SUM(conversions) / NULLIF(SUM(clicks), 0) * 100, 2) AS cvr, ROUND(SUM(cost) / NULLIF(SUM(conversions), 0), 2) AS cpa FROM keywords_daily WHERE client_id = 'd1e2971e-e7c9-4bfe-8594-e73cf2ddb927' AND date BETWEEN %(start_date)s AND %(end_date)s GROUP BY campaign_id, campaign_name, ad_group_id, ad_group_name, criterion_id, keyword_text, match_type, is_negative ORDER BY spend DESC",
+    "analysis": [
+      "Evaluate keywords within their respective ad groups and campaigns using spend, conversions and CPA to identify the strongest and weakest keywords.",
+      "Identify keywords consuming significant spend but generating disproportionately few conversions or carrying unusually high CPA.",
+      "Examine CTR, CPC, CVR and match type to identify keyword-level performance issues and determine which keywords require deeper investigation."
+    ],
+    "recommendation": [
+      "Identify opportunities to reduce wasted spend from keywords with high CPA and weak conversion contribution.",
+      "Highlight keywords with strong conversion volume and efficient CPA that may warrant further investment evaluation.",
+      "Based on the identified keyword issue, recommend the most relevant next level of investigation: search terms or ads. Explain why that level should be investigated."
+    ]
+  },
+  {
+    "name": "search_term_performance",
+    "query": "SELECT campaign_id, campaign_name, ad_group_id, ad_group_name, search_term, targeting_status, criterion_id AS keyword_id, keyword_text, keyword_match_type, search_term_match_type, SUM(impressions) AS impressions, SUM(clicks) AS clicks, SUM(cost) AS spend, SUM(conversions) AS conversions, ROUND(SUM(clicks)::numeric / NULLIF(SUM(impressions), 0) * 100, 2) AS ctr, ROUND(SUM(cost) / NULLIF(SUM(clicks), 0), 2) AS cpc, ROUND(SUM(conversions) / NULLIF(SUM(clicks), 0) * 100, 2) AS cvr, ROUND(SUM(cost) / NULLIF(SUM(conversions), 0), 2) AS cpa FROM search_terms_daily WHERE client_id = 'd1e2971e-e7c9-4bfe-8594-e73cf2ddb927' AND date BETWEEN %(start_date)s AND %(end_date)s GROUP BY campaign_id, campaign_name, ad_group_id, ad_group_name, search_term, targeting_status, criterion_id, keyword_text, keyword_match_type, search_term_match_type ORDER BY spend DESC",
+    "analysis": [
+      "Evaluate search terms within their respective keywords, ad groups and campaigns using spend, conversions and CPA to identify the strongest and weakest search terms.",
+      "Identify search terms consuming significant spend but generating disproportionately few conversions or carrying unusually high CPA.",
+      "Examine CTR, CPC, CVR, targeting status and match types to identify irrelevant or inefficient search traffic requiring investigation."
+    ],
+    "recommendation": [
+      "Identify search terms generating wasted spend and recommend adding them as negative keywords where their relevance and performance justify exclusion.",
+      "Highlight search terms generating strong conversion volume at efficient CPA that may warrant closer targeting or keyword expansion.",
+      "Recommend whether the search term should be excluded, retained or used to inform new keyword targeting, explaining the decision using its performance and relevance."
+    ]
+  },
+  {
+    "name": "ad_performance",
+    "query": "SELECT campaign_id, campaign_name, ad_group_id, ad_group_name, ad_id, ad_name, ad_type, ad_status, ad_strength, headlines, descriptions, final_urls, path1, path2, display_url, SUM(impressions) AS impressions, SUM(clicks) AS clicks, SUM(cost) AS spend, SUM(conversions) AS conversions, ROUND(SUM(clicks)::numeric / NULLIF(SUM(impressions), 0) * 100, 2) AS ctr, ROUND(SUM(cost) / NULLIF(SUM(clicks), 0), 2) AS cpc, ROUND(SUM(conversions) / NULLIF(SUM(clicks), 0) * 100, 2) AS cvr, ROUND(SUM(cost) / NULLIF(SUM(conversions), 0), 2) AS cpa FROM ads_daily WHERE client_id = 'd1e2971e-e7c9-4bfe-8594-e73cf2ddb927' AND date BETWEEN %(start_date)s AND %(end_date)s GROUP BY campaign_id, campaign_name, ad_group_id, ad_group_name, ad_id, ad_name, ad_type, ad_status, ad_strength, headlines, descriptions, final_urls, path1, path2, display_url ORDER BY spend DESC",
+    "analysis": [
+      "Evaluate ads within their respective ad groups and campaigns using spend, conversions and CPA to identify the strongest and weakest ads.",
+      "Identify ads consuming significant spend but generating disproportionately few conversions or carrying unusually high CPA.",
+      "Examine CTR, CPC, CVR, ad strength and ad status to identify creative performance issues and determine which ads require deeper investigation."
+    ],
+    "recommendation": [
+      "Identify opportunities to reduce wasted spend from ads with high CPA and weak conversion contribution.",
+      "Highlight ads generating strong conversion volume at efficient CPA that may warrant further investment.",
+      "Recommend creative improvements or further investigation based on ad strength, engagement and conversion performance, explaining the evidence behind the recommendation."
+    ]
+  }
+]

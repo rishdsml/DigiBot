@@ -1,0 +1,45 @@
+/*
+ * Feature-card art (FeatureArt.tsx): the dashboard's own pieces, set small inside a .dv3 scope so
+ * they use dash-v3.css exactly as the dashboard does. Still at rest; the clips play from FeatureArt's
+ * own timeline, and the pieces' built-in motion (the spend glow, Digibot's wave) runs only while the
+ * card is hovered or focused.
+ */
+.dv3.dv-art {
+  min-height: 0;
+  background: transparent;
+  width: 100%;
+}
+.dv-art .dv-chat { min-height: 0; }
+
+/* the showcase stages and the CTA ground: the real dashboard pieces with their motion running */
+.dv3.dv-stage {
+  min-height: 0;
+  background: transparent;
+}
+
+/* paused at rest */
+.dv-art .dv-glow > i,
+.dv-art .dv-glow > s { animation-play-state: paused; }
+.group:is(:hover, :focus-within) .dv-art .dv-glow > i,
+.group:is(:hover, :focus-within) .dv-art .dv-glow > s { animation-play-state: running; }
+
+/* Digibot waves once when its card is hovered, as it does on its own button */
+.group:is(:hover, :focus-within) .dv-art .dv-bot-arm { animation: dv-wave 1.4s var(--dv-ease) both; }
+.group:is(:hover, :focus-within) .dv-art .dv-bot-eyes { animation: dv-blink 0.32s ease-in-out 0.9s both; }
+
+/* the dashboard's loading bar (its animate-pulse skeletons), here with a light travelling along it */
+.dv-art .dv-skel {
+  display: block;
+  height: 10px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, rgb(35 36 46 / 0.06) 0%, rgb(55 59 139 / 0.14) 50%, rgb(35 36 46 / 0.06) 100%);
+  background-size: 220% 100%;
+  animation: dv-skel 1.4s linear infinite;
+}
+@keyframes dv-skel { from { background-position: 110% 0; } to { background-position: -110% 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .dv-art .dv-skel { animation: none; }
+  .group:is(:hover, :focus-within) .dv-art .dv-bot-arm,
+  .group:is(:hover, :focus-within) .dv-art .dv-bot-eyes { animation: none; }
+}

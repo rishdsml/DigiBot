@@ -1,0 +1,13 @@
+{
+  "results": [
+    {"segments": {"date": "2026-11-15", "conversionAction": "customers/7731902845/conversionActions/901000001"}, "metrics": {"conversions": "4.0", "conversionsValue": "0.0", "allConversions": "4.0", "allConversionsValue": "0.0"}},
+    {"segments": {"date": "2026-11-15", "conversionAction": "customers/7731902845/conversionActions/901000002"}, "metrics": {"conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}},
+    {"segments": {"date": "2026-11-15", "conversionAction": "customers/7731902845/conversionActions/901000003"}, "metrics": {"conversions": "2.0", "conversionsValue": "0.0", "allConversions": "3.0", "allConversionsValue": "0.0"}},
+    {"segments": {"date": "2026-11-15", "conversionAction": "customers/7731902845/conversionActions/901000004"}, "metrics": {"conversions": "0.0", "conversionsValue": "0.0", "allConversions": "1.0", "allConversionsValue": "0.0"}},
+
+    {"segments": {"date": "2026-11-16", "conversionAction": "customers/7731902845/conversionActions/901000001"}, "metrics": {"conversions": "3.0", "conversionsValue": "0.0", "allConversions": "3.0", "allConversionsValue": "0.0"}},
+    {"segments": {"date": "2026-11-16", "conversionAction": "customers/7731902845/conversionActions/901000002"}, "metrics": {"conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}},
+    {"segments": {"date": "2026-11-16", "conversionAction": "customers/7731902845/conversionActions/901000003"}, "metrics": {"conversions": "2.0", "conversionsValue": "0.0", "allConversions": "3.0", "allConversionsValue": "0.0"}},
+    {"segments": {"date": "2026-11-16", "conversionAction": "customers/7731902845/conversionActions/901000004"}, "metrics": {"conversions": "0.0", "conversionsValue": "0.0", "allConversions": "1.0", "allConversionsValue": "0.0"}}
+  ]
+}

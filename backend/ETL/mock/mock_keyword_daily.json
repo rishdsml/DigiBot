@@ -1,0 +1,365 @@
+{
+  "results": [
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "biddingStrategyType": "MAXIMIZE_CONVERSIONS"},
+      "adGroup": {"id": "601000001", "name": "Road Accidents", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000001",
+        "keyword": {"text": "road accident lawyer", "matchType": "EXACT"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 8, "searchPredictedCtr": "ABOVE_AVERAGE", "creativeQualityScore": "ABOVE_AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "210", "clicks": "17", "costMicros": "805000000", "conversions": "4.0", "conversionsValue": "0.0", "allConversions": "4.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "biddingStrategyType": "MAXIMIZE_CONVERSIONS"},
+      "adGroup": {"id": "601000001", "name": "Road Accidents", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000002",
+        "keyword": {"text": "accident compensation claim", "matchType": "PHRASE"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 7, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "183", "clicks": "13", "costMicros": "620000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "biddingStrategyType": "MAXIMIZE_CONVERSIONS"},
+      "adGroup": {"id": "601000001", "name": "Road Accidents", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000003",
+        "keyword": {"text": "personal injury attorney", "matchType": "BROAD"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 6, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "BELOW_AVERAGE"}
+      },
+      "metrics": {"impressions": "126", "clicks": "10", "costMicros": "445000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "biddingStrategyType": "MAXIMIZE_CONVERSIONS"},
+      "adGroup": {"id": "601000002", "name": "Workplace Injuries", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000004",
+        "keyword": {"text": "workplace injury claim", "matchType": "EXACT"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 7, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "ABOVE_AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "172", "clicks": "13", "costMicros": "580000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "biddingStrategyType": "MAXIMIZE_CONVERSIONS"},
+      "adGroup": {"id": "601000002", "name": "Workplace Injuries", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000005",
+        "keyword": {"text": "employee accident lawyer", "matchType": "PHRASE"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 6, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "127", "clicks": "9", "costMicros": "470000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "biddingStrategyType": "TARGET_CPA"},
+      "adGroup": {"id": "601000003", "name": "Divorce Proceedings", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000006",
+        "keyword": {"text": "divorce lawyer pune", "matchType": "EXACT"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 8, "searchPredictedCtr": "ABOVE_AVERAGE", "creativeQualityScore": "ABOVE_AVERAGE", "postClickQualityScore": "ABOVE_AVERAGE"}
+      },
+      "metrics": {"impressions": "188", "clicks": "13", "costMicros": "510000000", "conversions": "2.0", "conversionsValue": "0.0", "allConversions": "2.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "biddingStrategyType": "TARGET_CPA"},
+      "adGroup": {"id": "601000003", "name": "Divorce Proceedings", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000007",
+        "keyword": {"text": "divorce attorney fees", "matchType": "PHRASE"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 6, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "115", "clicks": "8", "costMicros": "310000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "biddingStrategyType": "TARGET_CPA"},
+      "adGroup": {"id": "601000004", "name": "Child Custody", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000008",
+        "keyword": {"text": "child custody lawyer", "matchType": "EXACT"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 7, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "ABOVE_AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "128", "clicks": "8", "costMicros": "335000000", "conversions": "1.0", "conversionsValue": "0.0", "allConversions": "1.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "biddingStrategyType": "TARGET_CPA"},
+      "adGroup": {"id": "601000004", "name": "Child Custody", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000009",
+        "keyword": {"text": "child custody legal advice", "matchType": "PHRASE"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 6, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "68", "clicks": "5", "costMicros": "195000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000003", "name": "Property Disputes 2026", "biddingStrategyType": "MANUAL_CPC"},
+      "adGroup": {"id": "601000005", "name": "Land Disputes", "cpcBidMicros": "65000000"},
+      "adGroupCriterion": {
+        "criterionId": "501000010",
+        "keyword": {"text": "property dispute lawyer", "matchType": "EXACT"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": "65000000",
+        "qualityInfo": {"qualityScore": 6, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "102", "clicks": "6", "costMicros": "390000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000003", "name": "Property Disputes 2026", "biddingStrategyType": "MANUAL_CPC"},
+      "adGroup": {"id": "601000005", "name": "Land Disputes", "cpcBidMicros": "65000000"},
+      "adGroupCriterion": {
+        "criterionId": "501000011",
+        "keyword": {"text": "free lawyer consultation", "matchType": "BROAD"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": "65000000",
+        "qualityInfo": {"qualityScore": 4, "searchPredictedCtr": "BELOW_AVERAGE", "creativeQualityScore": "BELOW_AVERAGE", "postClickQualityScore": "BELOW_AVERAGE"}
+      },
+      "metrics": {"impressions": "61", "clicks": "4", "costMicros": "260000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {"id": "801000003", "name": "Property Disputes 2026", "biddingStrategyType": "MANUAL_CPC"},
+      "adGroup": {"id": "601000005", "name": "Land Disputes", "cpcBidMicros": "65000000"},
+      "adGroupCriterion": {
+        "criterionId": "501000012",
+        "keyword": {"text": "land dispute legal help", "matchType": "PHRASE"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": "65000000",
+        "qualityInfo": {"qualityScore": 5, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "BELOW_AVERAGE"}
+      },
+      "metrics": {"impressions": "30", "clicks": "1", "costMicros": "120000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "biddingStrategyType": "MAXIMIZE_CONVERSIONS"},
+      "adGroup": {"id": "601000001", "name": "Road Accidents", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000001",
+        "keyword": {"text": "road accident lawyer", "matchType": "EXACT"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 8, "searchPredictedCtr": "ABOVE_AVERAGE", "creativeQualityScore": "ABOVE_AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "214", "clicks": "17", "costMicros": "815000000", "conversions": "4.0", "conversionsValue": "0.0", "allConversions": "4.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "biddingStrategyType": "MAXIMIZE_CONVERSIONS"},
+      "adGroup": {"id": "601000001", "name": "Road Accidents", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000002",
+        "keyword": {"text": "accident compensation claim", "matchType": "PHRASE"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 7, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "184", "clicks": "14", "costMicros": "625000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "biddingStrategyType": "MAXIMIZE_CONVERSIONS"},
+      "adGroup": {"id": "601000001", "name": "Road Accidents", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000003",
+        "keyword": {"text": "personal injury attorney", "matchType": "BROAD"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 6, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "BELOW_AVERAGE"}
+      },
+      "metrics": {"impressions": "128", "clicks": "10", "costMicros": "440000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "biddingStrategyType": "MAXIMIZE_CONVERSIONS"},
+      "adGroup": {"id": "601000002", "name": "Workplace Injuries", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000004",
+        "keyword": {"text": "workplace injury claim", "matchType": "EXACT"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 7, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "ABOVE_AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "174", "clicks": "13", "costMicros": "585000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000001", "name": "Personal Injury 2026", "biddingStrategyType": "MAXIMIZE_CONVERSIONS"},
+      "adGroup": {"id": "601000002", "name": "Workplace Injuries", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000005",
+        "keyword": {"text": "employee accident lawyer", "matchType": "PHRASE"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 6, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "128", "clicks": "9", "costMicros": "475000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "biddingStrategyType": "TARGET_CPA"},
+      "adGroup": {"id": "601000003", "name": "Divorce Proceedings", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000006",
+        "keyword": {"text": "divorce lawyer pune", "matchType": "EXACT"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 8, "searchPredictedCtr": "ABOVE_AVERAGE", "creativeQualityScore": "ABOVE_AVERAGE", "postClickQualityScore": "ABOVE_AVERAGE"}
+      },
+      "metrics": {"impressions": "190", "clicks": "13", "costMicros": "515000000", "conversions": "2.0", "conversionsValue": "0.0", "allConversions": "2.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "biddingStrategyType": "TARGET_CPA"},
+      "adGroup": {"id": "601000003", "name": "Divorce Proceedings", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000007",
+        "keyword": {"text": "divorce attorney fees", "matchType": "PHRASE"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 6, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "116", "clicks": "8", "costMicros": "310000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "biddingStrategyType": "TARGET_CPA"},
+      "adGroup": {"id": "601000004", "name": "Child Custody", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000008",
+        "keyword": {"text": "child custody lawyer", "matchType": "EXACT"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 7, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "ABOVE_AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "129", "clicks": "9", "costMicros": "340000000", "conversions": "1.0", "conversionsValue": "0.0", "allConversions": "1.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000002", "name": "Family Law 2026", "biddingStrategyType": "TARGET_CPA"},
+      "adGroup": {"id": "601000004", "name": "Child Custody", "cpcBidMicros": null},
+      "adGroupCriterion": {
+        "criterionId": "501000009",
+        "keyword": {"text": "child custody legal advice", "matchType": "PHRASE"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": null,
+        "qualityInfo": {"qualityScore": 6, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "68", "clicks": "5", "costMicros": "190000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000003", "name": "Property Disputes 2026", "biddingStrategyType": "MANUAL_CPC"},
+      "adGroup": {"id": "601000005", "name": "Land Disputes", "cpcBidMicros": "65000000"},
+      "adGroupCriterion": {
+        "criterionId": "501000010",
+        "keyword": {"text": "property dispute lawyer", "matchType": "EXACT"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": "65000000",
+        "qualityInfo": {"qualityScore": 6, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "AVERAGE"}
+      },
+      "metrics": {"impressions": "103", "clicks": "5", "costMicros": "325000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000003", "name": "Property Disputes 2026", "biddingStrategyType": "MANUAL_CPC"},
+      "adGroup": {"id": "601000005", "name": "Land Disputes", "cpcBidMicros": "65000000"},
+      "adGroupCriterion": {
+        "criterionId": "501000011",
+        "keyword": {"text": "free lawyer consultation", "matchType": "BROAD"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": "65000000",
+        "qualityInfo": {"qualityScore": 4, "searchPredictedCtr": "BELOW_AVERAGE", "creativeQualityScore": "BELOW_AVERAGE", "postClickQualityScore": "BELOW_AVERAGE"}
+      },
+      "metrics": {"impressions": "62", "clicks": "4", "costMicros": "260000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {"id": "801000003", "name": "Property Disputes 2026", "biddingStrategyType": "MANUAL_CPC"},
+      "adGroup": {"id": "601000005", "name": "Land Disputes", "cpcBidMicros": "65000000"},
+      "adGroupCriterion": {
+        "criterionId": "501000012",
+        "keyword": {"text": "land dispute legal help", "matchType": "PHRASE"},
+        "status": "ENABLED",
+        "approvalStatus": "APPROVED",
+        "negative": false,
+        "cpcBidMicros": "65000000",
+        "qualityInfo": {"qualityScore": 5, "searchPredictedCtr": "AVERAGE", "creativeQualityScore": "AVERAGE", "postClickQualityScore": "BELOW_AVERAGE"}
+      },
+      "metrics": {"impressions": "26", "clicks": "1", "costMicros": "175000000", "conversions": "0.0", "conversionsValue": "0.0", "allConversions": "0.0", "allConversionsValue": "0.0"}
+    }
+  ]
+}

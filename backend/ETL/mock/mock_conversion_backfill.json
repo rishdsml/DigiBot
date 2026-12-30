@@ -1,0 +1,2836 @@
+{
+  "results": [
+    {
+      "segments": {
+        "date": "2026-11-01",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-01",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-01",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-01",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-02",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-02",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-02",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "1.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-02",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-03",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-03",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-03",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-03",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-04",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-04",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-04",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-04",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-05",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "8.0",
+        "conversionsValue": "0.0",
+        "allConversions": "8.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-05",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "8.0",
+        "conversionsValue": "0.0",
+        "allConversions": "8.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-05",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-05",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-06",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-06",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-06",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-06",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-07",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "8.0",
+        "conversionsValue": "0.0",
+        "allConversions": "8.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-07",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "8.0",
+        "conversionsValue": "0.0",
+        "allConversions": "8.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-07",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-07",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-08",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-08",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-08",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-08",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-09",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-09",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-09",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-09",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-10",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-10",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-10",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-10",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-11",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-11",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-11",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-11",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-12",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "7.0",
+        "conversionsValue": "0.0",
+        "allConversions": "7.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-12",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-12",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-12",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-13",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-13",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-13",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-13",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-14",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-14",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-14",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-14",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-15",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-15",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-15",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-15",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-16",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-16",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-16",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-16",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-17",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-17",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-17",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-17",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-18",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-18",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-18",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-18",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-19",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-19",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-19",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-19",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-20",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "8.0",
+        "conversionsValue": "0.0",
+        "allConversions": "8.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-20",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-20",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-20",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-21",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-21",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-21",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-21",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-22",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-22",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-22",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-22",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-23",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-23",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-23",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-23",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-24",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-24",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-24",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-24",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-25",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-25",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-25",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-25",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-26",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "7.0",
+        "conversionsValue": "0.0",
+        "allConversions": "7.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-26",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-26",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-26",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-27",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-27",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-27",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-27",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-28",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-28",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-28",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-28",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-29",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-29",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-29",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-29",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-30",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-30",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-30",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-11-30",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-01",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-01",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-01",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-01",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-02",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-02",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-02",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-02",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-03",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "8.0",
+        "conversionsValue": "0.0",
+        "allConversions": "8.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-03",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-03",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-03",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-04",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-04",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-04",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "1.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-04",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-05",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "7.0",
+        "conversionsValue": "0.0",
+        "allConversions": "7.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-05",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-05",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-05",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-06",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-06",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-06",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-06",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-07",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-07",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-07",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-07",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-08",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-08",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-08",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-08",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-09",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-09",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-09",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-09",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-10",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "7.0",
+        "conversionsValue": "0.0",
+        "allConversions": "7.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-10",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-10",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-10",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-11",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-11",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-11",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-11",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-12",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-12",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-12",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-12",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-13",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-13",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-13",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-13",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-14",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-14",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-14",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "1.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-14",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-15",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-15",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-15",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-15",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-16",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-16",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-16",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-16",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-17",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "7.0",
+        "conversionsValue": "0.0",
+        "allConversions": "7.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-17",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-17",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-17",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-18",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-18",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-18",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-18",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-19",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-19",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-19",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-19",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-20",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-20",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-20",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-20",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-21",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "8.0",
+        "conversionsValue": "0.0",
+        "allConversions": "8.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-21",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-21",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "7.0",
+        "conversionsValue": "0.0",
+        "allConversions": "8.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-21",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-22",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "9.0",
+        "conversionsValue": "0.0",
+        "allConversions": "9.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-22",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-22",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-22",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-23",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "8.0",
+        "conversionsValue": "0.0",
+        "allConversions": "8.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-23",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-23",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-23",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-24",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "5.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-24",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-24",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-24",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-25",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-25",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-25",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "2.0",
+        "conversionsValue": "0.0",
+        "allConversions": "3.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-25",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-26",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-26",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-26",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-26",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-27",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-27",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-27",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "4.0",
+        "conversionsValue": "0.0",
+        "allConversions": "5.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-27",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-28",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "6.0",
+        "conversionsValue": "0.0",
+        "allConversions": "6.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-28",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-28",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-28",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "1.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-29",
+        "conversionAction": "customers/7731902845/conversionActions/901000001"
+      },
+      "metrics": {
+        "conversions": "8.0",
+        "conversionsValue": "0.0",
+        "allConversions": "8.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-29",
+        "conversionAction": "customers/7731902845/conversionActions/901000002"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "0.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-29",
+        "conversionAction": "customers/7731902845/conversionActions/901000003"
+      },
+      "metrics": {
+        "conversions": "3.0",
+        "conversionsValue": "0.0",
+        "allConversions": "4.0",
+        "allConversionsValue": "0.0"
+      }
+    },
+    {
+      "segments": {
+        "date": "2026-12-29",
+        "conversionAction": "customers/7731902845/conversionActions/901000004"
+      },
+      "metrics": {
+        "conversions": "0.0",
+        "conversionsValue": "0.0",
+        "allConversions": "2.0",
+        "allConversionsValue": "0.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "results": [
+    {
+      "conversionAction": {
+        "resourceName": "customers/7731902845/conversionActions/901000001",
+        "id": "901000001",
+        "name": "Consultation Request",
+        "category": "SUBMIT_LEAD_FORM",
+        "type": "WEBPAGE",
+        "origin": "WEBSITE",
+        "primaryForGoal": true,
+        "status": "ENABLED"
+      }
+    },
+    {
+      "conversionAction": {
+        "resourceName": "customers/7731902845/conversionActions/901000002",
+        "id": "901000002",
+        "name": "Consultation Request - Form",
+        "category": "SUBMIT_LEAD_FORM",
+        "type": "WEBPAGE",
+        "origin": "WEBSITE",
+        "primaryForGoal": true,
+        "status": "ENABLED"
+      }
+    },
+    {
+      "conversionAction": {
+        "resourceName": "customers/7731902845/conversionActions/901000003",
+        "id": "901000003",
+        "name": "Phone Call",
+        "category": "PHONE_CALL_LEAD",
+        "type": "CLICK_TO_CALL",
+        "origin": "GOOGLE_HOSTED",
+        "primaryForGoal": true,
+        "status": "ENABLED"
+      }
+    },
+    {
+      "conversionAction": {
+        "resourceName": "customers/7731902845/conversionActions/901000004",
+        "id": "901000004",
+        "name": "WhatsApp Enquiry",
+        "category": "CONTACT",
+        "type": "WEBPAGE",
+        "origin": "WEBSITE",
+        "primaryForGoal": false,
+        "status": "ENABLED"
+      }
+    }
+  ]
+}

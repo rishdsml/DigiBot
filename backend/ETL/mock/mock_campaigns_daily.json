@@ -1,0 +1,161 @@
+{
+  "results": [
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {
+        "id": "801000001",
+        "name": "Personal Injury 2026",
+        "advertisingChannelType": "SEARCH",
+        "advertisingChannelSubType": null,
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "biddingStrategyType": "MAXIMIZE_CONVERSIONS",
+        "maximizeConversions": {"targetCpaMicros": null},
+        "targetCpa": null,
+        "targetRoas": null,
+        "maximizeConversionValue": null
+      },
+      "campaignBudget": {
+        "id": "701000001",
+        "amountMicros": "3000000000",
+        "period": "DAILY",
+        "explicitlyShared": false,
+        "referenceCount": 1,
+        "deliveryMethod": "STANDARD"
+      },
+      "metrics": {"impressions": "818", "clicks": "62", "costMicros": "2920000000", "conversions": "4.0", "conversionsValue": "0.0", "searchImpressionShare": "0.22", "searchBudgetLostImpressionShare": "0.71", "searchRankLostImpressionShare": "0.07", "topImpressionPercentage": "0.68", "absoluteTopImpressionPercentage": "0.31"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {
+        "id": "801000002",
+        "name": "Family Law 2026",
+        "advertisingChannelType": "SEARCH",
+        "advertisingChannelSubType": null,
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "biddingStrategyType": "TARGET_CPA",
+        "targetCpa": {"targetCpaMicros": "500000000"},
+        "maximizeConversions": null,
+        "targetRoas": null,
+        "maximizeConversionValue": null
+      },
+      "campaignBudget": {
+        "id": "701000002",
+        "amountMicros": "2000000000",
+        "period": "DAILY",
+        "explicitlyShared": false,
+        "referenceCount": 1,
+        "deliveryMethod": "STANDARD"
+      },
+      "metrics": {"impressions": "499", "clicks": "34", "costMicros": "1350000000", "conversions": "3.0", "conversionsValue": "0.0", "searchImpressionShare": "0.59", "searchBudgetLostImpressionShare": "0.21", "searchRankLostImpressionShare": "0.20", "topImpressionPercentage": "0.52", "absoluteTopImpressionPercentage": "0.21"}
+    },
+    {
+      "segments": {"date": "2026-11-15"},
+      "campaign": {
+        "id": "801000003",
+        "name": "Property Disputes 2026",
+        "advertisingChannelType": "SEARCH",
+        "advertisingChannelSubType": null,
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "biddingStrategyType": "MANUAL_CPC",
+        "targetCpa": null,
+        "maximizeConversions": null,
+        "targetRoas": null,
+        "maximizeConversionValue": null
+      },
+      "campaignBudget": {
+        "id": "701000003",
+        "amountMicros": "1500000000",
+        "period": "DAILY",
+        "explicitlyShared": false,
+        "referenceCount": 1,
+        "deliveryMethod": "STANDARD"
+      },
+      "metrics": {"impressions": "193", "clicks": "11", "costMicros": "770000000", "conversions": "0.0", "conversionsValue": "0.0", "searchImpressionShare": "0.43", "searchBudgetLostImpressionShare": "0.04", "searchRankLostImpressionShare": "0.53", "topImpressionPercentage": "0.37", "absoluteTopImpressionPercentage": "0.14"}
+    },
+
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {
+        "id": "801000001",
+        "name": "Personal Injury 2026",
+        "advertisingChannelType": "SEARCH",
+        "advertisingChannelSubType": null,
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "biddingStrategyType": "MAXIMIZE_CONVERSIONS",
+        "maximizeConversions": {"targetCpaMicros": null},
+        "targetCpa": null,
+        "targetRoas": null,
+        "maximizeConversionValue": null
+      },
+      "campaignBudget": {
+        "id": "701000001",
+        "amountMicros": "3000000000",
+        "period": "DAILY",
+        "explicitlyShared": false,
+        "referenceCount": 1,
+        "deliveryMethod": "STANDARD"
+      },
+      "metrics": {"impressions": "826", "clicks": "63", "costMicros": "2940000000", "conversions": "4.0", "conversionsValue": "0.0", "searchImpressionShare": "0.21", "searchBudgetLostImpressionShare": "0.72", "searchRankLostImpressionShare": "0.07", "topImpressionPercentage": "0.69", "absoluteTopImpressionPercentage": "0.31"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {
+        "id": "801000002",
+        "name": "Family Law 2026",
+        "advertisingChannelType": "SEARCH",
+        "advertisingChannelSubType": null,
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "biddingStrategyType": "TARGET_CPA",
+        "targetCpa": {"targetCpaMicros": "500000000"},
+        "maximizeConversions": null,
+        "targetRoas": null,
+        "maximizeConversionValue": null
+      },
+      "campaignBudget": {
+        "id": "701000002",
+        "amountMicros": "2000000000",
+        "period": "DAILY",
+        "explicitlyShared": false,
+        "referenceCount": 1,
+        "deliveryMethod": "STANDARD"
+      },
+      "metrics": {"impressions": "503", "clicks": "35", "costMicros": "1360000000", "conversions": "3.0", "conversionsValue": "0.0", "searchImpressionShare": "0.60", "searchBudgetLostImpressionShare": "0.20", "searchRankLostImpressionShare": "0.20", "topImpressionPercentage": "0.53", "absoluteTopImpressionPercentage": "0.22"}
+    },
+    {
+      "segments": {"date": "2026-11-16"},
+      "campaign": {
+        "id": "801000003",
+        "name": "Property Disputes 2026",
+        "advertisingChannelType": "SEARCH",
+        "advertisingChannelSubType": null,
+        "status": "ENABLED",
+        "primaryStatus": "ELIGIBLE",
+        "primaryStatusReasons": [],
+        "biddingStrategyType": "MANUAL_CPC",
+        "targetCpa": null,
+        "maximizeConversions": null,
+        "targetRoas": null,
+        "maximizeConversionValue": null
+      },
+      "campaignBudget": {
+        "id": "701000003",
+        "amountMicros": "1500000000",
+        "period": "DAILY",
+        "explicitlyShared": false,
+        "referenceCount": 1,
+        "deliveryMethod": "STANDARD"
+      },
+      "metrics": {"impressions": "191", "clicks": "10", "costMicros": "760000000", "conversions": "0.0", "conversionsValue": "0.0", "searchImpressionShare": "0.42", "searchBudgetLostImpressionShare": "0.05", "searchRankLostImpressionShare": "0.53", "topImpressionPercentage": "0.36", "absoluteTopImpressionPercentage": "0.13"}
+    }
+  ]
+}
